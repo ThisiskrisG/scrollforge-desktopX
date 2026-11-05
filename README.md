@@ -145,7 +145,7 @@ npm test           # Run test suite
 
 ```
 scrollforge-desktop/
-├── src/
+├── sxc/
 │   ├── components/
 │   │   ├── Editor.js          # Monaco Editor wrapper
 │   │   ├── FileExplorer.js    # File tree navigation
@@ -336,4 +336,3 @@ For issues, questions, or suggestions:
 
 *Last Updated: September 2026*
 *Version: 1.0.0*
-
