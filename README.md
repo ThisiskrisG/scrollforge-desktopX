@@ -305,6 +305,12 @@ if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
 5. **See results** → View output in live preview pane
 6. **Auto-save** → Changes saved automatically every 30 seconds
 
+## 🧊 ThermoLab beverage prototype
+
+The workspace includes a beverage cold-chain thermostat simulator, a live bottle concept preview, and an interpreted FizzScript recipe editor. Recipes accept `product`, `beverage` (`soda`, `water`, or `sparkling_water`), `setpoint` (0–15°C), `bottle` (100–3000ml), `carbonation` (0–6 volumes), and `note` commands. Select Python to run a Python snippet with Pyodide. Use **Pop out** to expand the editor or the PNG/JPG buttons to export the product recipe card.
+
+GitHub Pages deploys on pushes to `main`. For first-time Pages enablement, add a repository Actions secret named `PAGES_TOKEN` containing a token with Pages write access (or a classic token with the `repo` scope). Pull requests run the build without attempting to enable or deploy Pages.
+
 ## 🤝 Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
