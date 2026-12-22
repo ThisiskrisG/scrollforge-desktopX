@@ -31,31 +31,26 @@ A modern cross-platform desktop IDE featuring real Python execution via Pyodide 
 ## 🚀 Quick Start
 
 ### Prerequisites
-- Node.js (v14 or higher)
-- npm or yarn
+- Node.js 18 or newer
+- npm
 
-### Installation
+### Install and run
 
-1. Clone the repo:
-   ```bash
-   git clone https://github.com/thisiskrisg/scrollforge-desktop.git
-   cd scrollforge-desktop
-   ```
+```bash
+git clone https://github.com/ThisiskrisG/scrollforge-desktopX.git
+cd scrollforge-desktopX
+npm install
+npm run dev
+```
 
-2. Install dependencies:
-   ```bash
-   npm install
-   ```
+Open the local URL printed by Vite (usually `http://localhost:5173`).
 
-3. Start the development server:
-   ```bash
-   npm start
-   ```
+Build and preview a production bundle:
 
-4. Open your browser and navigate to:
-   ```
-   http://localhost:3000
-   ```
+```bash
+npm run build
+npm run preview
+```
 
 ## 📸 Visual Guide
 
@@ -135,10 +130,9 @@ Accent: #0078d4 (Blue)
 ## 📜 Available Scripts
 
 ```bash
-npm start          # Start development server (port 3000)
+npm run dev        # Start Vite with hot reload
 npm run build      # Build for production
-npm run dev        # Development mode with hot reload
-npm test           # Run test suite
+npm run preview    # Preview the production build
 ```
 
 ## 📁 Project Structure
